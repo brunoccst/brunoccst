@@ -10,6 +10,8 @@ Whether it’s a small feature or a complex project, I aim to ensure that everyt
 
 I'm learning the ways of leading a team and I fully believe in the power of teamwork. I hope that I impact the team's success positively and that I can support my colleagues in achieving their professional and personal goals.</p>
 
+You can find more about me in my personal site: https://brunoccst.netlify.app/
+
 ###
 
 <h2 align="left">Stuff that I use</h2>
