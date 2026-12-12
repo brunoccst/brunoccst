@@ -3,12 +3,9 @@
 ###
 
 <p align="left">
-I like to drink mate 🧉, discover new bands 🎸 and code. 💻
+I like to drink mate 🧉, discover new bands 🎸 and create solutions. 💻
 
-I like to think that if I made someone’s life better, then it was worth it.
-Whether it’s a small feature or a complex project, I aim to ensure that everything we create makes a positive difference for both my colleagues and our customers.
-
-I'm learning the ways of leading a team and I fully believe in the power of teamwork. I hope that I impact the team's success positively and that I can support my colleagues in achieving their professional and personal goals.</p>
+If I made someone’s life better, then it was worth it. I want to create solutions that positively affect people.</p>
 
 You can find more about me in my personal site: https://brunoccst.netlify.app/
 
